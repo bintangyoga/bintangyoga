@@ -1,18 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=12,20,24&text=Bintang%20Yoga&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Design%20Engineer%20%C2%B7%20Agentic%20AI%20Maximalist&descSize=18&descAlignY=60" alt="Bintang Yoga" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=12,20,24&text=Bintang%20Yoga&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Founding%20Engineer%20%C2%B7%20Agentic%20AI%20Workflows&descSize=18&descAlignY=60" alt="Bintang Yoga" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=I+don't+just+use+AI+%E2%80%94+I+run+a+team+of+agents;plan+%E2%86%92+tickets+%E2%86%92+delegate+%E2%86%92+ship;Design+brain.+Frontend+hands.+Go+backend+in+progress.)](https://bintangyoga.dev)
 
 [![Portfolio](https://img.shields.io/badge/bintangyoga.dev-0b0b0f?style=for-the-badge&logo=safari&logoColor=white)](https://bintangyoga.dev)
-[![Links](https://img.shields.io/badge/links.bintangyoga.dev-7c3aed?style=for-the-badge&logo=linktree&logoColor=white)](https://links.bintangyoga.dev)
-[![Kinarya](https://img.shields.io/badge/Kinarya%20Tumbuh%20Digital-111827?style=for-the-badge&logo=rocket&logoColor=white)](https://kinaryadigital.com)
 
 </div>
 
 ## ⚡ Agentic-first, by default
 
-I'm a **maximalist adopter of agentic AI workflows**. Almost everything I build moves through a loop where agents do the heavy lifting and I stay on direction, taste and review.
+I build products with **agentic AI workflows**. Agents do the heavy lifting while I stay on direction, taste and review.
 
 ```mermaid
 flowchart LR
@@ -29,7 +27,9 @@ flowchart LR
 - **Review** every diff myself: agents write, I decide
 - Same loop for code, design, content and even business ops
 
-## 🛠️ Building right now
+## 🛠️ Open source
+
+I create and maintain these open source projects:
 
 | Project | What it is |
 | :-- | :-- |
