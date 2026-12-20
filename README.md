@@ -33,7 +33,7 @@ I create and maintain these open source projects:
 
 | Project | What it is |
 | :-- | :-- |
-| [**glass-orbit**](https://github.com/bintangyoga/glass-orbit) | Glassmorphic React component library |
+| [**glass-orbit**](https://github.com/bintangyoga/glass-orbit) | Mobile-first glassmorphic React component library |
 | [**iconimotion**](https://github.com/bintangyoga/iconimotion) | Animated icons for the web, fully customisable (colour, size, stroke) · MIT · on npm |
 | [**figdiff**](https://github.com/bintangyoga/figdiff) | Figma design diffing tool · MIT · on npm |
 
