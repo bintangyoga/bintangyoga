@@ -8,7 +8,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:000000,100:0b3d2c&text=Agentic-first&fontSize=26&fontColor=ffffff&fontAlignY=42" alt="Agentic-first" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:000000,100:0b3d2c&text=Agentic-first&fontSize=28&fontColor=ffffff&fontAlignY=30" alt="Agentic-first" width="100%" />
 
 I build products with **agentic AI workflows**. Agents do the heavy lifting while I stay on direction, taste and review.
 
@@ -34,7 +34,7 @@ flowchart LR
 - **Review** every diff myself: agents write, I decide
 - Same loop for code, design, content and even business ops
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:000000,100:0b3d2c&text=Open%20source&fontSize=26&fontColor=ffffff&fontAlignY=42" alt="Open source" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:000000,100:0b3d2c&text=Open%20source&fontSize=28&fontColor=ffffff&fontAlignY=30" alt="Open source" width="100%" />
 
 I create and maintain these open source projects:
 
@@ -44,7 +44,7 @@ I create and maintain these open source projects:
 | [**iconimotion**](https://github.com/bintangyoga/iconimotion) | Animated icons for React: 2,521 SVG icons that draw in and animate on hover · MIT · on npm · [website](https://iconimotion.bintangyoga.dev) |
 | [**figdiff**](https://github.com/bintangyoga/figdiff) | Review FigCraft design changes like code · MIT · on npm · [website](https://figdiff.bintangyoga.dev) |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:000000,100:0b3d2c&text=Toolbox&fontSize=26&fontColor=ffffff&fontAlignY=42" alt="Toolbox" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:000000,100:0b3d2c&text=Toolbox&fontSize=28&fontColor=ffffff&fontAlignY=30" alt="Toolbox" width="100%" />
 
 ![React](https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=00ffa3)
 ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=nextdotjs&logoColor=00ffa3)
@@ -57,7 +57,7 @@ I create and maintain these open source projects:
 ![Figma](https://img.shields.io/badge/Figma-0a0a0a?style=flat-square&logo=figma&logoColor=00ffa3)
 ![Claude](https://img.shields.io/badge/Claude-0a0a0a?style=flat-square&logo=anthropic&logoColor=00ffa3)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:000000,100:0b3d2c&text=Stats&fontSize=26&fontColor=ffffff&fontAlignY=42" alt="Stats" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:000000,100:0b3d2c&text=Stats&fontSize=28&fontColor=ffffff&fontAlignY=30" alt="Stats" width="100%" />
 
 <div align="center">
 
@@ -66,7 +66,7 @@ I create and maintain these open source projects:
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:000000,100:0b3d2c&text=Let%27s%20talk&fontSize=26&fontColor=ffffff&fontAlignY=42" alt="Let's talk" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:000000,100:0b3d2c&text=Let%27s%20talk&fontSize=28&fontColor=ffffff&fontAlignY=30" alt="Let's talk" width="100%" />
 
 Open to collaboration on open source, design systems and AI-assisted product building. Based in Bandung, Indonesia 🇮🇩
 
